@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claims-fraud-graph"
+version = "0.1.0"
+description = "Synthetic insurance claims-fraud graph generator for graph-based fraud detection."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Vaynork" }]
+keywords = ["insurance", "fraud-detection", "synthetic-data", "graph", "gnn", "claims"]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Financial and Insurance Industry",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["claims_fraud_graph"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
